@@ -1,9 +1,9 @@
 {
-  "last_success_at": "2026-12-08T14:26:35.238812+00:00",
-  "snapshot_date": "2026-12-08",
+  "last_success_at": "2026-12-09T16:45:49.215418+00:00",
+  "snapshot_date": "2026-12-09",
   "model_version": "20261019-b5ff585",
-  "n_candidates": 1520,
-  "runtime_seconds": 194.6,
+  "n_candidates": 1455,
+  "runtime_seconds": 396.6,
   "freeze_conflict": false,
   "missing_hours_older_than_3d": 0,
   "dbt_freshness_passed": true,
